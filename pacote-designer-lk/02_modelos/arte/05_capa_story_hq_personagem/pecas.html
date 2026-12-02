@@ -1,0 +1,60 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>LK · Reel HQ · capa e Story</title>
+<style>
+@font-face{font-family:Sora;font-weight:600;src:url(../../../assets/sora-latin-600-normal.woff2)}
+@font-face{font-family:Sora;font-weight:700;src:url(../../../assets/sora-latin-700-normal.woff2)}
+@font-face{font-family:Sora;font-weight:800;src:url(../../../assets/sora-latin-800-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}body{background:#222;-webkit-font-smoothing:antialiased;color:#fff}
+.art{position:relative;overflow:hidden;width:1080px;margin-bottom:40px;background:radial-gradient(900px 800px at 80% 75%,rgba(0,128,255,.18),transparent 65%),radial-gradient(1100px 900px at 10% 0%,#0B1F3A,transparent 70%),linear-gradient(180deg,#060912,#03050A)}
+.art[data-format=ig_feed]{height:1350px}.art[data-format=ig_story]{height:1920px}
+.abs{position:absolute}.grain{position:absolute;inset:0;background:url(../../../assets/grain.png);mix-blend-mode:overlay;opacity:.35;pointer-events:none}
+.h{font-family:Sora;font-weight:800;letter-spacing:-.05em;line-height:1.02}
+.b{color:#1E8BFF;text-shadow:0 0 34px rgba(0,128,255,.45)}
+.body{font:600 36px/1.38 Sora;color:rgba(205,215,228,.88)}
+svg{overflow:visible}
+</style></head><body data-wait>
+
+<!-- CAPA DO REEL PARA O FEED 1080×1350 -->
+<section class="art" id="capa" data-format="ig_feed" data-name="LK_ReelHQ_Capa_Feed_1080x1350">
+  <svg class="abs" id="cv" style="left:0;top:0" width="1080" height="1350"></svg>
+  <img class="abs" src="../../../assets/logo-lk-monograma.png" style="left:90px;top:84px;width:54px">
+  <div class="abs" style="left:174px;top:96px;background:#FFE14D;color:#0A0D14;font:800 22px/1 Sora;letter-spacing:.08em;padding:9px 14px;border:4px solid #0A0D14">UMA HISTÓRIA QUE SE REPETE</div>
+  <div class="abs h" style="left:86px;top:184px;font-size:70px;white-space:nowrap">VOCÊ QUER <span class="b">MAIS LEADS…</span></div>
+  <div class="abs h" style="left:86px;top:282px;font-size:64px;color:#E6ECF4">MAS CONSEGUE ATENDER<br>OS QUE JÁ TEM?</div>
+  <div class="grain"></div>
+</section>
+
+<!-- STORY COMPLEMENTAR · enquete nativa na área livre y ≈ 1030–1330 -->
+<section class="art" id="story" data-format="ig_story" data-name="LK_ReelHQ_Story_Enquete">
+  <svg class="abs" id="sv" style="left:0;top:0" width="1080" height="1920"></svg>
+  <img class="abs" src="../../../assets/logo-lk-full.png" style="left:90px;top:262px;width:120px">
+  <div class="abs h" style="left:86px;top:420px;font-size:86px">SE <span class="b">30 NOVOS<br>CONTATOS</span><br>CHEGASSEM HOJE…</div>
+  <div class="abs h" style="left:86px;top:720px;font-size:62px;color:#E6ECF4">SUA EMPRESA<br>CONSEGUIRIA<br>ATENDER TODOS?</div>
+  <div class="abs body" style="left:90px;top:950px;width:880px;font-size:32px">Não adianta aumentar a aquisição se o atendimento não consegue acompanhar.</div>
+  <div class="grain"></div>
+</section>
+
+<script src="hq_char.js"></script>
+<script>
+// CAPA: quadro de HQ com o empresário sobrecarregado e notificações ao redor
+{const N=[['Olá, quero um orçamento','msg',540,560],['Chamada perdida','call',600,660],['Ainda está disponível?','msg',90,600],['Pode me ligar?','msg',120,700],['Oi? Alguém aí?','msg',600,760]];
+ let s=HQDEFS+`<defs><clipPath id="cpc"><rect x="60" y="470" width="960" height="800"/></clipPath></defs>
+  <rect x="46" y="456" width="988" height="828" fill="#F4F7FB"/>
+  <g clip-path="url(#cpc)"><rect x="60" y="470" width="960" height="800" fill="#0B2244"/><rect x="60" y="470" width="960" height="800" fill="url(#ht)"/>
+  ${speed(540,1000,200,900,52,'#4DA6FF',.28)}
+  <g transform="translate(540 1040) scale(1.3)">${emp('tenso',{sweat:true,gaze:[-.6,-.4]})}</g>
+  <g transform="translate(740 1110) rotate(10) scale(.95)">${fone(1)}</g>
+  ${N.map(([t,k,x,y],i)=>`<g transform="rotate(${[-3,4,-5,3,-2][i]} ${x+200} ${y+38})">${notif(x,y,i===1||i===3?360:i===0?430:400,t,k)}</g>`).join('')}
+  <text x="900" y="530" transform="rotate(8 900 530)" text-anchor="middle" font-family="Sora" font-weight="800" font-style="italic" font-size="70" fill="#FFE14D" stroke="#0A0D14" stroke-width="6" paint-order="stroke">BZZZ!</text></g>
+  <rect x="60" y="470" width="960" height="800" fill="none" stroke="#0A0D14" stroke-width="10"/>`;
+ document.getElementById('cv').innerHTML=s;}
+// STORY: contatos entrando num fluxo que afunila no atendimento
+{let s=`<defs><filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>`;
+ const y=1430;s+=`<path d="M90,${y-70} L640,${y-70} L760,${y-18} L990,${y-18} M90,${y+70} L640,${y+70} L760,${y+18} L990,${y+18}" stroke="rgba(77,166,255,.45)" stroke-width="3" fill="none"/>`;
+ const r=(i)=>{const x=Math.sin(i*91.7+3)*43758.5;return x-Math.floor(x)};
+ for(let i=0;i<30;i++){const x=110+(i%10)*52+r(i)*14,yy=y-52+Math.floor(i/10)*48+r(i+9)*10;s+=`<circle cx="${x}" cy="${yy}" r="12" fill="#4DA6FF" opacity="${.45+r(i+3)*.5}"/>`}
+ s+=`<rect x="760" y="${y-18}" width="230" height="36" rx="8" fill="#0A1426"/>`;
+ for(let i=0;i<3;i++)s+=`<circle cx="${800+i*70}" cy="${y}" r="11" fill="#E8F4FF" filter="url(#gl)"/>`;
+ s+=`<text x="760" y="${y+120}" font-family="Sora" font-weight="700" font-size="24" letter-spacing="5" fill="#fff">ATENDIMENTO</text><text x="90" y="${y+120}" font-family="Sora" font-weight="700" font-size="24" letter-spacing="5" fill="#8CCBFF">NOVOS CONTATOS</text>`;
+ document.getElementById('sv').innerHTML=s;}
+document.fonts.ready.then(()=>document.body.dataset.ready=1);
+</script></body></html>

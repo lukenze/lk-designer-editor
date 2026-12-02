@@ -1,0 +1,52 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>LK · Marcas inesquecíveis · capa e Story</title>
+<style>
+@font-face{font-family:Sora;font-weight:600;src:url(../../../assets/sora-latin-600-normal.woff2)}
+@font-face{font-family:Sora;font-weight:700;src:url(../../../assets/sora-latin-700-normal.woff2)}
+@font-face{font-family:Sora;font-weight:800;src:url(../../../assets/sora-latin-800-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}body{background:#222;-webkit-font-smoothing:antialiased;color:#fff}
+.art{position:relative;overflow:hidden;width:1080px;margin-bottom:40px;background:radial-gradient(900px 800px at 80% 75%,rgba(0,128,255,.18),transparent 65%),radial-gradient(1100px 900px at 10% 0%,#0B1F3A,transparent 70%),linear-gradient(180deg,#060912,#03050A)}
+.art[data-format=ig_feed]{height:1350px}.art[data-format=ig_story]{height:1920px}
+.abs{position:absolute}.grain{position:absolute;inset:0;background:url(../../../assets/grain.png);mix-blend-mode:overlay;opacity:.35;pointer-events:none}
+.h{font-family:Sora;font-weight:800;letter-spacing:-.05em;line-height:1.02}
+.b{color:#1E8BFF;text-shadow:0 0 34px rgba(0,128,255,.45)}
+.body{font:600 34px/1.38 Sora;color:rgba(205,215,228,.88)}
+svg{overflow:visible}
+</style></head><body data-wait>
+
+<section class="art" id="capa" data-format="ig_feed" data-name="LK_ReelMarcas_Capa_Feed_1080x1350">
+  <svg class="abs" id="cv" style="left:0;top:0" width="1080" height="1350"></svg>
+  <img class="abs" src="../../../assets/logo-lk-monograma.png" style="left:90px;top:84px;width:54px">
+  <div class="abs h" style="left:86px;top:180px;font-size:80px">POR QUE ALGUMAS<br>MARCAS SÃO<br><span class="b">IMPOSSÍVEIS<br>DE ESQUECER?</span></div>
+  <div class="grain"></div>
+</section>
+
+<!-- STORY · sticker de pergunta na área livre y ≈ 1040–1380 -->
+<section class="art" id="story" data-format="ig_story" data-name="LK_ReelMarcas_Story_Pergunta">
+  <svg class="abs" id="sv" style="left:0;top:0" width="1080" height="1920"></svg>
+  <img class="abs" src="../../../assets/logo-lk-full.png" style="left:90px;top:262px;width:120px">
+  <div class="abs h" style="left:86px;top:420px;font-size:78px">QUANDO VOCÊ PENSA<br>EM UMA <span class="b">MARCA FORTE,</span><br>QUAL É A PRIMEIRA<br>QUE VEM À SUA<br>CABEÇA?</div>
+  <div class="abs body" style="left:90px;top:870px;width:880px;font-size:32px">Reconhecimento não acontece por acaso. <span style="color:#fff">É construído com consistência.</span></div>
+  <div class="grain"></div>
+</section>
+
+<script src="hq_char.js"></script>
+<script src="marca_moro.js"></script>
+<script>
+// CAPA: quadro de HQ — a consumidora "vê" o símbolo antes do nome; formas soltas giram ao redor da memória
+{let s=HQDEFS+`<defs><clipPath id="cp"><rect x="60" y="640" width="960" height="640"/></clipPath></defs>
+  <rect x="46" y="626" width="988" height="668" fill="#F4F7FB"/><g clip-path="url(#cp)"><rect x="60" y="640" width="960" height="640" fill="#0E2A52"/><rect x="60" y="640" width="960" height="640" fill="url(#ht)"/>
+  ${speed(330,1180,160,900,48,'#4DA6FF',.25)}
+  <g transform="translate(330 1170) scale(1.05)">${cons('reconhece',{gaze:[1,-1]})}</g>
+  <path d="M600,700 C600,650 680,630 720,660 C750,610 860,610 890,660 C950,640 1000,690 980,750 C1020,790 1000,860 940,870 C940,940 850,960 810,920 C770,970 670,960 650,910 C590,920 560,850 600,810 C560,780 560,720 600,700Z" fill="#fff" stroke="#0A0D14" stroke-width="7"/>
+  <circle cx="560" cy="940" r="22" fill="#fff" stroke="#0A0D14" stroke-width="6"/><circle cx="525" cy="990" r="13" fill="#fff" stroke="#0A0D14" stroke-width="5"/>
+  <g transform="translate(790 790)">${moroSym(70,6)}</g>
+  <g opacity=".85"><rect x="640" y="700" width="38" height="38" fill="#2F7DE0" stroke="#0A0D14" stroke-width="4" transform="rotate(14 659 719)"/><path d="M920,700 L944,742 L896,742Z" fill="#FFE14D" stroke="#0A0D14" stroke-width="4"/><circle cx="930" cy="880" r="16" fill="#9FD0FF" stroke="#0A0D14" stroke-width="4"/></g></g>
+  <rect x="60" y="640" width="960" height="640" fill="none" stroke="#0A0D14" stroke-width="10"/>`;
+ document.getElementById('cv').innerHTML=s;}
+// STORY: muitas formas apagadas; uma "?" acesa no centro da memória
+{let s=`<defs><filter id="gl2" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="24"/></filter></defs>`;const r=i=>{const x=Math.sin(i*77.3+5)*43758.5;return x-Math.floor(x)};
+ for(let i=0;i<26;i++){const x=110+r(i)*860,y=1440+r(i+40)*150,z=14+r(i+80)*20,k=Math.floor(r(i+3)*3);s+=k===0?`<circle cx="${x}" cy="${y}" r="${z}" fill="none" stroke="rgba(205,215,228,.25)" stroke-width="3"/>`:k===1?`<rect x="${x-z}" y="${y-z}" width="${z*2}" height="${z*2}" fill="none" stroke="rgba(205,215,228,.25)" stroke-width="3"/>`:`<path d="M${x},${y-z} L${x+z},${y+z} L${x-z},${y+z}Z" fill="none" stroke="rgba(205,215,228,.25)" stroke-width="3"/>`}
+ s+=`<circle cx="540" cy="1515" r="70" fill="#1E8BFF" opacity=".35" filter="url(#gl2)"/><circle cx="540" cy="1515" r="48" fill="#0A1426" stroke="#1E8BFF" stroke-width="5"/><text x="540" y="1538" text-anchor="middle" font-family="Sora" font-weight="800" font-size="64" fill="#4DA6FF">?</text>`;
+ document.getElementById('sv').innerHTML=s;}
+document.fonts.ready.then(()=>document.body.dataset.ready=1);
+</script></body></html>

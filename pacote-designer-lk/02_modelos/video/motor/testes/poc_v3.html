@@ -1,0 +1,23 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Sora;font-weight:800;src:url(../assets/sora-latin-800-normal.woff2)}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#03050A}
+#bg{position:absolute;inset:0;background:radial-gradient(800px 700px at 50% 42%,#0B3158,transparent 70%),#03050A}
+canvas{position:absolute;inset:0}
+#t{position:absolute;left:0;right:0;top:1220px;text-align:center;font:800 96px/1 Sora;letter-spacing:-.04em;color:#fff}
+#t span{display:inline-block;margin:0 .12em}
+</style></head><body><div id="bg"></div><canvas id="c" width="1080" height="1920"></canvas><div id="t"></div>
+<script type="module">
+import * as THREE from '../vendor/three.module.js';import {RoomEnvironment} from '../vendor/RoomEnvironment.js';
+const r=new THREE.WebGLRenderer({canvas:document.getElementById('c'),antialias:true,alpha:true,preserveDrawingBuffer:true});r.setSize(1080,1920,false);r.toneMapping=THREE.ACESFilmicToneMapping;
+const sc=new THREE.Scene();const pm=new THREE.PMREMGenerator(r);sc.environment=pm.fromScene(new RoomEnvironment(),.04).texture;
+const cam=new THREE.PerspectiveCamera(30,1080/1920,.1,100);
+const mat=new THREE.MeshPhysicalMaterial({color:0x0A6CFF,metalness:.6,roughness:.22,clearcoat:1,clearcoatRoughness:.15});
+const g=new THREE.Group();for(let i=0;i<5;i++){const m=new THREE.Mesh(new THREE.CylinderGeometry(1,1,.22,96),mat);m.position.y=i*.26;g.add(m)}sc.add(g);
+const k=new THREE.DirectionalLight(0x4DA6FF,2.5);k.position.set(-3,4,2);sc.add(k);
+const W=['SER','LEMBRADO'];document.getElementById('t').innerHTML=W.map(w=>`<span>${w}</span>`).join('');const S=[...document.querySelectorAll('#t span')];
+const eo=x=>1-Math.pow(1-Math.min(1,Math.max(0,x)),4);
+window.renderAt=t=>{const p=eo(t/1.6);g.rotation.set(.5-p*.25,t*1.4,0);g.position.set(0,1.2-p*.9,0);cam.position.set(0,2.2,mix(12,8.5,p));cam.lookAt(0,.6,0);r.render(sc,cam);
+  S.forEach((s,i)=>{const q=eo((t-.5-i*.18)/.6);s.style.opacity=q;s.style.filter=`blur(${(1-q)*18}px)`;s.style.transform=`translateY(${(1-q)*60}px)`})};
+const mix=(a,b,p)=>a+(b-a)*p;
+document.fonts.ready.then(()=>{window.ready=1});
+</script></body></html>

@@ -1,0 +1,104 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>LK · Marketing não deveria ser uma aposta</title>
+<style>
+@font-face{font-family:Sora;font-weight:600;src:url(../../../assets/sora-latin-600-normal.woff2)}
+@font-face{font-family:Sora;font-weight:700;src:url(../../../assets/sora-latin-700-normal.woff2)}
+@font-face{font-family:Sora;font-weight:800;src:url(../../../assets/sora-latin-800-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#222;-webkit-font-smoothing:antialiased;color:#fff}
+.art{position:relative;overflow:hidden;width:1080px;margin-bottom:40px;
+  background:radial-gradient(900px 700px at 78% 62%,rgba(0,128,255,.22),transparent 65%),radial-gradient(1200px 900px at 20% 0%,#0B1F3A 0%,transparent 70%),linear-gradient(180deg,#060912,#03050A)}
+.art[data-format=ig_feed]{height:1350px}.art[data-format=ig_story]{height:1920px}
+.abs{position:absolute}
+.floor{position:absolute;left:-60%;right:-60%;height:900px;background-image:linear-gradient(rgba(0,128,255,.16) 2px,transparent 2px),linear-gradient(90deg,rgba(0,128,255,.16) 2px,transparent 2px);background-size:110px 110px;transform-origin:50% 100%;transform:perspective(800px) rotateX(70deg);-webkit-mask-image:linear-gradient(to top,#000 0%,transparent 85%)}
+.grain{position:absolute;inset:0;background:url(../../../assets/grain.png);mix-blend-mode:overlay;opacity:.4;pointer-events:none}
+.vig{position:absolute;inset:0;background:radial-gradient(120% 90% at 50% 45%,transparent 58%,rgba(0,0,0,.55));pointer-events:none}
+.h{font-family:Sora;font-weight:800;letter-spacing:-.05em;line-height:1.02;color:#fff}
+.b{color:#1E8BFF;text-shadow:0 0 40px rgba(0,128,255,.45)}
+.lbl{font:700 22px/1 Sora;letter-spacing:.24em;text-transform:uppercase;color:#fff}
+.mute{color:rgba(201,212,226,.78)}
+svg{overflow:visible}
+</style></head><body data-wait>
+
+<!-- FEED -->
+<section class="art" id="feed" data-format="ig_feed" data-name="LK_2026-11-27_Feed_Marketing_Nao_E_Aposta">
+  <div class="floor" style="bottom:-150px"></div>
+  <svg class="abs" id="sf" style="left:0;top:0" width="1080" height="1350"></svg>
+  <img class="abs" src="../../../assets/logo-lk-monograma.png" style="left:90px;top:84px;width:56px">
+  <div class="abs lbl mute" style="right:90px;top:100px;font-size:22px">Performance · Estratégia</div>
+  <div class="abs h" style="left:86px;top:190px;font-size:104px">MARKETING<br>NÃO DEVERIA<br>SER UMA <span class="b">APOSTA.</span></div>
+  <div class="abs" style="left:90px;top:1150px;font:600 34px/1.3 Sora;letter-spacing:-.015em">Tudo conectado. <span class="mute">Tudo com propósito.</span></div>
+  <div class="abs" style="left:90px;top:1236px;height:2px;width:900px;background:linear-gradient(90deg,rgba(255,255,255,.18),transparent)"></div>
+  <img class="abs" src="../../../assets/logo-lk-full.png" style="right:90px;top:1150px;width:120px">
+  <div class="vig"></div><div class="grain"></div>
+</section>
+
+<!-- STORY (área livre para a enquete nativa: y ≈ 1000–1330) -->
+<section class="art" id="story" data-format="ig_story" data-name="LK_2026-11-27_Story_Enquete_Marketing_Previsivel">
+  <div class="floor" style="bottom:-180px"></div>
+  <svg class="abs" id="ss" style="left:0;top:0" width="1080" height="1920"></svg>
+  <img class="abs" src="../../../assets/logo-lk-full.png" style="left:84px;top:262px;width:118px">
+  <div class="abs h" style="left:86px;top:420px;font-size:80px;line-height:1.05">VOCÊ SABE O QUE<br>ACONTECE COM O<br>DINHEIRO QUE<br>INVESTE EM <span class="b">MARKETING?</span></div>
+  <div class="abs" style="left:90px;top:880px;width:820px;font:600 38px/1.35 Sora;letter-spacing:-.015em;color:rgba(214,224,236,.9)">Você acompanha o caminho entre o anúncio e a venda?</div>
+  
+  <div class="vig"></div><div class="grain"></div>
+</section>
+
+<script>
+const R=s=>()=>{s=(s*16807)%2147483647;return (s-1)/2147483646};
+const defs=`<defs>
+ <linearGradient id="dT" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22324E"/><stop offset="1" stop-color="#101A2C"/></linearGradient>
+ <linearGradient id="dL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0E1828"/><stop offset="1" stop-color="#070C16"/></linearGradient>
+ <linearGradient id="dR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15223A"/><stop offset="1" stop-color="#0A1120"/></linearGradient>
+ <linearGradient id="path" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#2B5C99" stop-opacity=".4"/><stop offset=".5" stop-color="#1E8BFF"/><stop offset="1" stop-color="#7CC4FF"/></linearGradient>
+ <filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="gl2" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="22"/></filter>
+ <filter id="bl"><feGaussianBlur stdDeviation="2.2"/></filter></defs>`;
+// dado em isometria (vidro escuro, arestas azuis) — a "aposta"
+function dado(cx,cy,s,rot){const a=s*.866,h=s/2,P=(x,y)=>`${x},${y}`;
+  const top=[P(cx,cy-s),P(cx+a,cy-h),P(cx,cy),P(cx-a,cy-h)],L=[P(cx-a,cy-h),P(cx,cy),P(cx,cy+s),P(cx-a,cy+h)],Rr=[P(cx,cy),P(cx+a,cy-h),P(cx+a,cy+h),P(cx,cy+s)];
+  const pip=(u,v,face)=>{let x,y;if(face==='t'){x=cx+(u-v)*a;y=cy-s+(u+v)*h}else if(face==='l'){x=cx-a+u*a;y=cy-h+u*h+v*s}else{x=cx+u*a;y=cy-u*h+v*s}
+    return `<ellipse cx="${x}" cy="${y}" rx="${s*.075}" ry="${s*.05}" fill="#9FD0FF" opacity=".85" transform="rotate(${face==='r'?-28:face==='l'?28:0} ${x} ${y})"/>`};
+  return `<g transform="rotate(${rot} ${cx} ${cy})">
+   <ellipse cx="${cx}" cy="${cy+s*1.05}" rx="${s*1.1}" ry="${s*.22}" fill="#000" opacity=".55" filter="url(#bl)"/>
+   <polygon points="${L.join(' ')}" fill="url(#dL)"/><polygon points="${Rr.join(' ')}" fill="url(#dR)"/><polygon points="${top.join(' ')}" fill="url(#dT)"/>
+   <polyline points="${[...top,top[0]].join(' ')}" fill="none" stroke="#4DA6FF" stroke-opacity=".7" stroke-width="2.4"/>
+   <path d="M${cx-a},${cy-h} V${cy+h} L${cx},${cy+s} L${cx+a},${cy+h} V${cy-h} M${cx},${cy} V${cy+s}" fill="none" stroke="#4DA6FF" stroke-opacity=".45" stroke-width="2"/>
+   ${pip(.5,.5,'t')}${pip(.3,.3,'l')}${pip(.7,.7,'l')}${pip(.25,.25,'r')}${pip(.5,.5,'r')}${pip(.75,.75,'r')}</g>`}
+// fragmentos do dado que se alinham até o início do sistema
+function particulas(x0,y0,x1,y1,n,seed){const r=R(seed);let s='';for(let i=0;i<n;i++){const t=Math.pow(i/n,.8),sp=(1-t)*70,x=x0+(x1-x0)*t+(r()-.5)*sp,y=y0+(y1-y0)*t+(r()-.5)*sp,z=(1-t)*9+2;
+  s+=`<rect x="${x}" y="${y}" width="${z}" height="${z}" fill="${t>.6?'#1E8BFF':'#4DA6FF'}" opacity="${.25+t*.7}" transform="rotate(${(1-t)*r()*90} ${x} ${y})"/>`}return s}
+// sistema: curva ascendente que conecta as etapas
+function sistema(nodes,labels,fim){const c=nodes;let d=`M${c[0][0]},${c[0][1]}`;
+  for(let i=1;i<c.length;i++){const [x0,y0]=c[i-1],[x1,y1]=c[i],mx=(x0+x1)/2;d+=` C${mx},${y0} ${mx},${y1} ${x1},${y1}`}
+  let s=`<path d="${d}" fill="none" stroke="#1E8BFF" stroke-width="16" opacity=".35" filter="url(#gl2)"/><path d="${d}" fill="none" stroke="url(#path)" stroke-width="4.5" filter="url(#gl)"/>`;
+  c.forEach(([x,y],i)=>{const last=i===c.length-1;
+    s+=last?`<circle cx="${x}" cy="${y}" r="70" fill="#1E8BFF" opacity=".35" filter="url(#gl2)"/><circle cx="${x}" cy="${y}" r="16" fill="#E8F4FF" filter="url(#gl)"/><circle cx="${x}" cy="${y}" r="34" fill="none" stroke="#7CC4FF" stroke-width="2"/>`
+      :`<circle cx="${x}" cy="${y}" r="20" fill="#06101E" stroke="#1E8BFF" stroke-width="3.5" filter="url(#gl)"/><circle cx="${x}" cy="${y}" r="7" fill="#9FD0FF"/>`;
+    if(labels[i]){const [t,dx,dy,anc]=labels[i];s+=`<text x="${x+dx}" y="${y+dy}" text-anchor="${anc||'start'}" font-family="Sora" font-weight="700" font-size="24" letter-spacing="4" fill="#fff">${t}</text>
+      <text x="${x+dx}" y="${y+dy-30}" text-anchor="${anc||'start'}" font-family="Sora" font-weight="700" font-size="22" letter-spacing="3" fill="#4DA6FF">0${i}</text>`}});
+  return s}
+// painéis de dados discretos ao fundo (sem números)
+function paineis(list){return list.map(([x,y,w,h,o])=>{let b='';for(let i=0;i<7;i++){const bh=h*.18+((i*37)%11)/11*h*.45+i*h*.03;b+=`<rect x="${x+24+i*(w-48)/7}" y="${y+h-24-bh}" width="${(w-48)/7-10}" height="${bh}" rx="3" fill="#1E8BFF" opacity="${.25+i*.07}"/>`}
+  return `<g opacity="${o}" filter="url(#bl)"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="16" fill="#0A1426" stroke="#4DA6FF" stroke-opacity=".25"/><rect x="${x+24}" y="${y+22}" width="${w*.35}" height="10" rx="5" fill="#fff" opacity=".25"/>${b}</g>`}).join('')}
+
+// FEED
+{const N=[[300,975],[470,930],[640,820],[790,700],[935,560]];
+ document.getElementById('sf').innerHTML=defs+paineis([[640,470,360,210,.32],[700,720,300,170,.22]])
+  +particulas(215,985,300,975,70,4)+dado(160,960,92,-8)
+  +sistema(N,[null,['ESTRATÉGIA',-10,58,'middle'],['AQUISIÇÃO',-10,62,'middle'],['QUALIFICAÇÃO',-30,64,'middle'],['CONVERSÃO',-40,72,'end']]);}
+// STORY: o caminho do anúncio à venda, com o trecho do meio "no escuro"
+{const N=[[150,1500],[400,1470],[660,1400],[930,1300]];
+ let s=defs+paineis([[600,1060,380,200,.2]]);
+ s+=dado(1000-60,1560,58,10).replace('<g ','<g opacity=".0" ');
+ const d=`M150,1500 C275,1500 275,1470 400,1470 C530,1470 530,1400 660,1400 C795,1400 795,1300 930,1300`;
+ s+=`<path d="${d}" fill="none" stroke="#1E8BFF" stroke-width="14" opacity=".3" filter="url(#gl2)"/>
+   <path d="${d}" fill="none" stroke="url(#path)" stroke-width="4.5" stroke-dasharray="14 16" filter="url(#gl)"/>
+   <rect x="290" y="1380" width="480" height="150" fill="url(#fog)"/><defs><radialGradient id="fog"><stop offset="0" stop-color="#03050A" stop-opacity=".95"/><stop offset="1" stop-color="#03050A" stop-opacity="0"/></radialGradient></defs>
+   <circle cx="150" cy="1500" r="20" fill="#06101E" stroke="#1E8BFF" stroke-width="3.5" filter="url(#gl)"/><circle cx="150" cy="1500" r="7" fill="#9FD0FF"/>
+   <circle cx="930" cy="1300" r="60" fill="#1E8BFF" opacity=".3" filter="url(#gl2)"/><circle cx="930" cy="1300" r="16" fill="#E8F4FF" filter="url(#gl)"/><circle cx="930" cy="1300" r="32" fill="none" stroke="#7CC4FF" stroke-width="2"/>
+   <text x="150" y="1560" text-anchor="middle" font-family="Sora" font-weight="700" font-size="24" letter-spacing="4" fill="#fff">ANÚNCIO</text>
+   <text x="930" y="1370" text-anchor="middle" font-family="Sora" font-weight="700" font-size="24" letter-spacing="4" fill="#fff">VENDA</text>
+   <text x="530" y="1452" text-anchor="middle" font-family="Sora" font-weight="800" font-size="64" fill="#4DA6FF" opacity=".9" style="filter:drop-shadow(0 0 14px rgba(0,128,255,.8))">?</text>`;
+ document.getElementById('ss').innerHTML=s;}
+document.fonts.ready.then(()=>document.body.dataset.ready=1);
+</script></body></html>

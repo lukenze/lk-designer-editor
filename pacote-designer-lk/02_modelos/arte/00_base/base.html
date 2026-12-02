@@ -1,0 +1,29 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Peça</title>
+<!-- Template base · copie para <projeto>/fonte/pecas.html. Uma prancheta = <section class="art" id="..." data-format="..." data-name="...">
+     Troque os tokens da marca do cliente em :root. Fontes da LK já apontadas; para outro cliente, troque os @font-face. -->
+<style>
+@font-face{font-family:Sora;font-weight:400;src:url(../../../assets/sora-latin-400-normal.woff2)}
+@font-face{font-family:Sora;font-weight:600;src:url(../../../assets/sora-latin-600-normal.woff2)}
+@font-face{font-family:Sora;font-weight:700;src:url(../../../assets/sora-latin-700-normal.woff2)}
+@font-face{font-family:Sora;font-weight:800;src:url(../../../assets/sora-latin-800-normal.woff2)}
+:root{ /* tokens da marca */
+  --c-bg:#06080C; --c-ink:#FFFFFF; --c-accent:#0080FF; --c-accent-2:#4DA6FF; --c-muted:#9AA6B6;
+  --f-display:Sora,sans-serif; --f-text:Inter,sans-serif; --m:90px; }
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#222;-webkit-font-smoothing:antialiased}
+.art{position:relative;overflow:hidden;background:var(--c-bg);color:var(--c-ink);font-family:var(--f-text);margin-bottom:40px}
+.art[data-format=ig_feed],.art[data-format=fb_feed],.art[data-format=linkedin_post]{width:1080px;height:1350px}
+.art[data-format=ig_square]{width:1080px;height:1080px}
+.art[data-format=ig_story],.art[data-format=ig_reel_cover],.art[data-format=meta_ads_story]{width:1080px;height:1920px}
+.art[data-format=wa_business_cover]{width:1920px;height:1080px}
+.art[data-format=yt_thumb]{width:1280px;height:720px}
+.abs{position:absolute}
+.display{font-family:var(--f-display);font-weight:800;letter-spacing:-.045em;line-height:1.04}
+.accent{color:var(--c-accent)}
+.body{font:400 38px/1.42 var(--f-text);color:var(--c-muted)}
+</style></head><body>
+<section class="art" id="feed_01" data-format="ig_feed" data-name="cliente_feed_01">
+  <div class="abs display" style="left:var(--m);top:220px;font-size:110px">TÍTULO<br><span class="accent">FORTE.</span></div>
+  <div class="abs body" style="left:var(--m);top:520px;width:820px">Texto de apoio curto, uma ideia por peça.</div>
+</section>
+</body></html>

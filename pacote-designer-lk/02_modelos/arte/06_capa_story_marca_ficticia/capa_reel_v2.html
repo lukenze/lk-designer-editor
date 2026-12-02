@@ -1,0 +1,40 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>LK · Marcas inesquecíveis · capa do Reel v2</title>
+<style>
+@font-face{font-family:Sora;font-weight:700;src:url(../../../assets/sora-latin-700-normal.woff2)}
+@font-face{font-family:Sora;font-weight:800;src:url(../../../assets/sora-latin-800-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}body{background:#222;-webkit-font-smoothing:antialiased;color:#fff}
+.art{position:relative;overflow:hidden;width:1080px;height:1920px;background:radial-gradient(900px 900px at 75% 70%,rgba(0,128,255,.2),transparent 65%),radial-gradient(1100px 1000px at 15% 20%,#0B1F3A,transparent 70%),linear-gradient(180deg,#060912,#03050A)}
+.abs{position:absolute}.grain{position:absolute;inset:0;background:url(../../../assets/grain.png);mix-blend-mode:overlay;opacity:.35;pointer-events:none}
+.h{font-family:Sora;font-weight:800;letter-spacing:-.05em;line-height:1.02}
+.b{color:#1E8BFF;text-shadow:0 0 34px rgba(0,128,255,.45)}
+svg{overflow:visible}
+</style></head><body data-wait>
+
+<!-- CAPA DO REEL 1080×1920 · tudo o que importa dentro do recorte 3:4 do perfil (y 240–1680) e do 4:5 do feed (y 285–1635);
+     título no miolo 1:1 (y 420–1500), largura útil ~1012 px centralizada -->
+<section class="art" id="capa" data-format="ig_reel_cover" data-name="LK_ReelMarcas_Capa_Reel_1080x1920_v2">
+  <svg class="abs" id="cv" style="left:0;top:0" width="1080" height="1920"></svg>
+  <img class="abs" src="../../../assets/logo-lk-monograma.png" style="left:90px;top:440px;width:54px">
+  <div class="abs h" style="left:86px;top:520px;font-size:80px">POR QUE ALGUMAS<br>MARCAS SÃO<br><span class="b">IMPOSSÍVEIS<br>DE ESQUECER?</span></div>
+  <div class="grain"></div>
+</section>
+
+<script src="hq_char.js"></script>
+<script src="marca_moro.js"></script>
+<script>
+{const dy=220;let s=HQDEFS+`<defs><clipPath id="cp"><rect x="60" y="${640+dy}" width="960" height="640"/></clipPath>
+  <linearGradient id="fadeT" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4DA6FF" stop-opacity=".0"/><stop offset="1" stop-color="#4DA6FF" stop-opacity=".10"/></linearGradient></defs>`;
+ // extensão decorativa (fora dos recortes: só aparece na tela cheia do Reel)
+ for(let i=0;i<9;i++){s+=`<circle cx="${120+i*105}" cy="150" r="5" fill="#4DA6FF" opacity="${.15+(i%3)*.08}"/><circle cx="${120+i*105}" cy="1790" r="5" fill="#4DA6FF" opacity="${.15+(i%3)*.08}"/>`}
+ s+=`<g transform="translate(0 ${dy})">
+  <rect x="46" y="626" width="988" height="668" fill="#F4F7FB"/><g clip-path="url(#cp)" transform="translate(0 ${-dy})"><g transform="translate(0 ${dy})"><rect x="60" y="640" width="960" height="640" fill="#0E2A52"/><rect x="60" y="640" width="960" height="640" fill="url(#ht)"/>
+  ${speed(330,1180,160,900,48,'#4DA6FF',.25)}
+  <g transform="translate(330 1170) scale(1.05)">${cons('reconhece',{gaze:[1,-1]})}</g>
+  <path d="M600,700 C600,650 680,630 720,660 C750,610 860,610 890,660 C950,640 1000,690 980,750 C1020,790 1000,860 940,870 C940,940 850,960 810,920 C770,970 670,960 650,910 C590,920 560,850 600,810 C560,780 560,720 600,700Z" fill="#fff" stroke="#0A0D14" stroke-width="7"/>
+  <circle cx="560" cy="940" r="22" fill="#fff" stroke="#0A0D14" stroke-width="6"/><circle cx="525" cy="990" r="13" fill="#fff" stroke="#0A0D14" stroke-width="5"/>
+  <g transform="translate(790 790)">${moroSym(70,6)}</g>
+  <g opacity=".85"><rect x="640" y="700" width="38" height="38" fill="#2F7DE0" stroke="#0A0D14" stroke-width="4" transform="rotate(14 659 719)"/><path d="M920,700 L944,742 L896,742Z" fill="#FFE14D" stroke="#0A0D14" stroke-width="4"/><circle cx="930" cy="880" r="16" fill="#9FD0FF" stroke="#0A0D14" stroke-width="4"/></g></g></g>
+  <rect x="60" y="640" width="960" height="640" fill="none" stroke="#0A0D14" stroke-width="10"/></g>`;
+ document.getElementById('cv').innerHTML=s;}
+document.fonts.ready.then(()=>document.body.dataset.ready=1);
+</script></body></html>

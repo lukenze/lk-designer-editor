@@ -1,0 +1,66 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>LK · perfil Instagram + banner WhatsApp</title>
+<style>
+@font-face{font-family:Sora;font-weight:700;src:url(../../../assets/sora-latin-700-normal.woff2)}
+@font-face{font-family:Sora;font-weight:800;src:url(../../../assets/sora-latin-800-normal.woff2)}
+@font-face{font-family:InterE;font-weight:500;src:url(../../../assets/inter-latin-500-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#222;-webkit-font-smoothing:antialiased;color:#fff}
+.art{position:relative;overflow:hidden;margin-bottom:40px}
+.abs{position:absolute}
+.grain{position:absolute;inset:0;background:url(../../../assets/grain.png);mix-blend-mode:overlay;opacity:.35;pointer-events:none}
+svg{overflow:visible}
+</style></head><body>
+<!-- símbolo oficial LK vetorizado (geometria do arquivo oficial, sem redesenho) -->
+<svg width="0" height="0" style="position:absolute"><defs>
+  <symbol id="lk" viewBox="0 0 233 211"><path d="M228.0,4.4 L161.6,4.4 L79.1,103.05 L165.2,205.8 L227.6,205.8 L139.8,103.05 Z"/><path d="M4.6,4.4 L4.6,205.8 L125.9,205.8 L92.4,164.7 L45.0,164.7 L45.0,4.4 Z"/></symbol>
+  <linearGradient id="eletrico" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#4FB0FF"/><stop offset=".38" stop-color="#1A8DFF"/><stop offset=".7" stop-color="#0080FF"/><stop offset="1" stop-color="#0066F0"/></linearGradient>
+  <filter id="neon" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="6" result="b1"/><feFlood flood-color="#0080FF" flood-opacity=".95"/><feComposite in2="b1" operator="in" result="g1"/>
+    <feGaussianBlur in="SourceAlpha" stdDeviation="22" result="b2"/><feFlood flood-color="#0080FF" flood-opacity=".75"/><feComposite in2="b2" operator="in" result="g2"/>
+    <feGaussianBlur in="SourceAlpha" stdDeviation="60" result="b3"/><feFlood flood-color="#0A6BFF" flood-opacity=".55"/><feComposite in2="b3" operator="in" result="g3"/>
+    <feMerge><feMergeNode in="g3"/><feMergeNode in="g2"/><feMergeNode in="g1"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs></svg>
+
+<!-- ═══════ FOTO DE PERFIL · 1080×1080 (corte circular) ═══════ -->
+<div class="art" id="avatar" style="width:1080px;height:1080px;background:radial-gradient(circle at 50% 47%,#0F3D73 0%,#08203F 30%,#040A16 62%,#020409 100%)">
+  <div class="abs" style="left:140px;top:120px;width:800px;height:800px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,128,255,.35),rgba(0,128,255,0));filter:blur(20px)"></div>
+  <svg class="abs" style="left:262px;top:285px" width="556" height="504" viewBox="0 0 233 211">
+    <g filter="url(#neon)"><use href="#lk" fill="url(#eletrico)"/></g>
+    <use href="#lk" fill="none" stroke="rgba(255,255,255,.35)" stroke-width=".55"/>
+  </svg>
+  <div class="grain"></div>
+</div>
+
+<!-- ═══════ BANNER WHATSAPP (capa) · 1920×1080 · v2 ═══════
+  Medido no print do app: área visível y≈108–972 (corte ≈2,2:1); foto de perfil centralizada, centro (960,810), raio ≈330;
+  botão "voltar" no canto superior esquerdo. Conteúdo fora dessas áreas. -->
+<div class="art" id="banner" style="width:1920px;height:1080px;background:linear-gradient(180deg,#081630 0%,#06101F 50%,#03060C 100%)">
+  <div class="abs" style="left:-200px;top:380px;width:2320px;height:300px;background:linear-gradient(90deg,rgba(0,128,255,.35),rgba(0,128,255,.12) 40%,rgba(0,128,255,.12) 60%,rgba(0,128,255,.35));filter:blur(80px)"></div>
+  <div class="abs" style="left:-60%;right:-60%;bottom:-260px;height:760px;background-image:linear-gradient(rgba(0,128,255,.18) 2px,transparent 2px),linear-gradient(90deg,rgba(0,128,255,.18) 2px,transparent 2px);background-size:120px 120px;transform-origin:50% 100%;transform:perspective(700px) rotateX(72deg);-webkit-mask-image:linear-gradient(to top,#000 5%,transparent 80%)"></div>
+  <!-- halo que recebe a foto de perfil -->
+  <div class="abs" style="left:509px;top:359px;width:900px;height:900px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,128,255,.40),rgba(0,128,255,0) 78%)"></div>
+  <svg class="abs" style="left:0;top:0" width="1920" height="1080">
+    <circle cx="959" cy="809" r="344" fill="none" stroke="rgba(77,166,255,.75)" stroke-width="3"/>
+    <circle cx="959" cy="809" r="392" fill="none" stroke="rgba(77,166,255,.22)" stroke-width="2"/>
+    <line x1="560" y1="809" x2="612" y2="809" stroke="rgba(77,166,255,.5)" stroke-width="2"/><line x1="1306" y1="809" x2="1340" y2="809" stroke="rgba(77,166,255,.5)" stroke-width="2"/>
+  </svg>
+  <!-- título: faixa superior central, acima do círculo -->
+  <div class="abs" style="left:0;right:0;top:150px;text-align:center;font:800 84px/1.08 Sora;letter-spacing:-.045em;text-shadow:0 2px 18px rgba(0,0,0,.55)">ESTRATÉGIA QUE CONECTA<br><span style="color:#3D9BFF;text-shadow:0 0 40px rgba(0,128,255,.75),0 2px 18px rgba(0,0,0,.5)">ANÚNCIO, LEAD E VENDA.</span></div>
+  <!-- logo oficial (símbolo vetorizado + assinatura oficial): lado esquerdo da foto -->
+  <div class="abs" style="left:150px;top:478px;width:430px;text-align:center">
+    <svg width="230" height="208" viewBox="0 0 233 211" style="display:block;margin:0 auto"><g filter="url(#neon)"><use href="#lk" fill="url(#eletrico)"/></g><use href="#lk" fill="none" stroke="rgba(255,255,255,.35)" stroke-width=".6"/></svg>
+    <img src="../../../assets/logo-lk-wordmark.png" style="width:400px;display:block;margin:34px auto 0">
+  </div>
+  <!-- serviços: lado direito da foto -->
+  <div class="abs" style="left:1350px;top:452px">
+    <svg class="abs" style="left:0;top:0" width="40" height="260"><line x1="16" y1="20" x2="16" y2="210" stroke="#0080FF" stroke-width="4"/>
+      <g fill="#0B1F3A" stroke="#0080FF" stroke-width="4"><circle cx="16" cy="20" r="13"/><circle cx="16" cy="115" r="13"/><circle cx="16" cy="210" r="13"/></g><g fill="#2E93FF"><circle cx="16" cy="20" r="5.5"/><circle cx="16" cy="115" r="5.5"/><circle cx="16" cy="210" r="5.5"/></g></svg>
+    <div class="abs" style="left:58px;top:0;font:700 40px/1 Sora;letter-spacing:-.02em;white-space:nowrap">Tráfego pago</div>
+    <div class="abs" style="left:58px;top:95px;font:700 40px/1 Sora;letter-spacing:-.02em;white-space:nowrap">Funil</div>
+    <div class="abs" style="left:58px;top:190px;font:700 40px/1 Sora;letter-spacing:-.02em;white-space:nowrap;color:#2E93FF">Processo comercial</div>
+  </div>
+  <div class="grain"></div>
+</div>
+<script>document.fonts.ready.then(()=>document.body.dataset.ready=1)</script>
+</body></html>

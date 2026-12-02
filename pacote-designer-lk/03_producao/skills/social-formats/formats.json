@@ -1,0 +1,14 @@
+{
+  "_nota": "safe = retângulo [x0,y0,x1,y1] onde texto/elementos essenciais devem ficar; crops = recortes para prévia; avoid = áreas a evitar (círculos/retângulos)",
+  "ig_feed":        {"w":1080,"h":1350,"safe":[60,60,1020,1290],"crops":{"grid_3x4":[34,0,1046,1350]}},
+  "ig_square":      {"w":1080,"h":1080,"safe":[60,60,1020,1020],"crops":{}},
+  "ig_story":       {"w":1080,"h":1920,"safe":[60,250,1020,1580],"crops":{}},
+  "ig_reel_cover":  {"w":1080,"h":1920,"safe":[60,240,1020,1680],"crops":{"grid_3x4":[0,240,1080,1680],"feed_4x5":[0,285,1080,1635],"quadrado_1x1":[0,420,1080,1500]}},
+  "ig_profile":     {"w":1080,"h":1080,"safe":[216,216,864,864],"crops":{},"avoid":[{"circle_outside":[540,540,540]}]},
+  "meta_ads_story": {"w":1080,"h":1920,"safe":[65,270,1015,1250],"crops":{}},
+  "fb_feed":        {"w":1080,"h":1350,"safe":[60,60,1020,1290],"crops":{}},
+  "wa_business_cover": {"w":1920,"h":1080,"safe":[200,110,1720,950],"crops":{"visivel_app":[0,94,1920,958]},"avoid":[{"circle":[959,809,345]},{"rect":[0,180,200,300]}]},
+  "linkedin_post":  {"w":1080,"h":1350,"safe":[60,60,1020,1290],"crops":{}},
+  "yt_thumb":       {"w":1280,"h":720,"safe":[50,40,1230,680],"crops":{},"avoid":[{"rect":[1090,650,1280,720]}]},
+  "ecom_produto":   {"w":1200,"h":1200,"safe":[60,60,1140,1140],"crops":{}}
+}

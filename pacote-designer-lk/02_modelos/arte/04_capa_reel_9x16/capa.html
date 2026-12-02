@@ -1,0 +1,30 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>LK · Reel leads · capa</title>
+<style>
+@font-face{font-family:Sora;font-weight:600;src:url(../../../assets/sora-latin-600-normal.woff2)}
+@font-face{font-family:Sora;font-weight:700;src:url(../../../assets/sora-latin-700-normal.woff2)}
+@font-face{font-family:Sora;font-weight:800;src:url(../../../assets/sora-latin-800-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}body{background:#222;-webkit-font-smoothing:antialiased;color:#fff}
+.art{position:relative;overflow:hidden;width:1080px;height:1920px;background:radial-gradient(900px 800px at 80% 72%,rgba(0,128,255,.2),transparent 65%),radial-gradient(1200px 1000px at 15% 0%,#0B1F3A,transparent 70%),linear-gradient(180deg,#060912,#03050A)}
+.abs{position:absolute}.grain{position:absolute;inset:0;background:url(../../../assets/grain.png);mix-blend-mode:overlay;opacity:.4}
+.vig{position:absolute;inset:0;background:radial-gradient(120% 90% at 50% 45%,transparent 58%,rgba(0,0,0,.55))}
+.h{font-family:Sora;font-weight:800;letter-spacing:-.05em;line-height:1.02}
+.b{color:#1E8BFF;text-shadow:0 0 40px rgba(0,128,255,.45)}
+</style></head><body>
+<section class="art" id="capa" data-format="ig_reel_cover" data-name="LK_Reel_Leads_CAPA_1080x1920">
+  <svg class="abs" style="left:0;top:0" width="1080" height="1920" id="sv"></svg>
+  <img class="abs" src="../../../assets/logo-lk-monograma.png" style="left:90px;top:300px;width:56px">
+  <div class="abs" style="left:90px;top:470px;font:700 24px/1 Sora;letter-spacing:.28em;color:#4DA6FF">O PROBLEMA NÃO É FALTA DE LEADS</div>
+  <div class="abs h" style="left:84px;top:520px;font-size:150px">MAIS<br>LEADS</div>
+  <div class="abs h b" style="left:84px;top:820px;font-size:160px;line-height:1">≠</div>
+  <div class="abs h" style="left:84px;top:990px;font-size:150px">MAIS<br><span class="b">VENDAS.</span></div>
+  <div class="vig"></div><div class="grain"></div>
+</section>
+<script>
+// fluxo de leads que vaza antes da venda (lado direito, não compete com o título)
+let s='<defs><filter id="g"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>';
+s+='<path d="M760,520 V1060" stroke="rgba(77,166,255,.55)" stroke-width="8" stroke-linecap="round"/><path d="M760,1160 V1320" stroke="rgba(255,255,255,.18)" stroke-width="8" stroke-dasharray="6 14" stroke-linecap="round"/>';
+s+='<circle cx="760" cy="1370" r="30" fill="none" stroke="rgba(255,255,255,.3)" stroke-width="4"/>';
+for(let i=0;i<9;i++){const y=540+i*60;s+=`<circle cx="760" cy="${y}" r="13" fill="#4DA6FF" filter="url(#g)" opacity="${.95-i*.03}"/>`}
+[[790,1110,.7],[830,1180,.5],[880,1260,.32],[930,1350,.18],[720,1130,.5],[690,1210,.3]].forEach(([x,y,o])=>s+=`<circle cx="${x}" cy="${y}" r="12" fill="#7A8AA0" opacity="${o}"/>`);
+document.getElementById('sv').innerHTML=s;
+</script></body></html>

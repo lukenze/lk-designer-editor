@@ -1,0 +1,50 @@
+/* LK Performance Digital — sistema visual de criativos (Meta Ads) */
+@font-face{font-family:Sora;font-weight:400;src:url(../assets/fonts/sora-latin-400-normal.woff2)}
+@font-face{font-family:Sora;font-weight:600;src:url(../assets/fonts/sora-latin-600-normal.woff2)}
+@font-face{font-family:Sora;font-weight:700;src:url(../assets/fonts/sora-latin-700-normal.woff2)}
+@font-face{font-family:Sora;font-weight:800;src:url(../assets/fonts/sora-latin-800-normal.woff2)}
+
+:root{
+  --lk-blue:#0080FF;      /* medido no arquivo oficial do logo */
+  --lk-blue-soft:#4DA6FF;
+  --ink:#06080C;          /* base preta */
+  --navy:#0B3158;         /* azul-marinho do fundo oficial */
+  --white:#FFFFFF;
+  --mute:#9AA6B6;
+  --line:rgba(255,255,255,.12);
+  --pad:84px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;overflow:hidden;background:var(--ink)}
+body.story{height:1920px}
+body{font-family:Inter,sans-serif;color:var(--white);-webkit-font-smoothing:antialiased;position:relative}
+
+.bg{position:absolute;inset:0;
+  background:
+    radial-gradient(900px 700px at 105% 108%, rgba(0,128,255,.28), transparent 60%),
+    radial-gradient(1100px 900px at 100% 100%, var(--navy), transparent 70%),
+    linear-gradient(160deg,#0A0C11 0%, var(--ink) 55%);
+}
+.grain{position:absolute;inset:0;background:url(../assets/grain.png);mix-blend-mode:overlay;opacity:.9;pointer-events:none;z-index:20}
+
+.frame{position:absolute;inset:0;padding:var(--pad);display:flex;flex-direction:column;z-index:2}
+body.story .frame{padding:250px var(--pad) 330px} /* zonas seguras de Stories/Reels */
+
+.brand{display:flex;align-items:center;gap:22px}
+.brand .mono{height:64px}
+.brand .wm{height:22px;margin-top:4px}
+
+.kicker{font:600 22px/1 Sora;letter-spacing:.22em;text-transform:uppercase;color:var(--lk-blue-soft);display:flex;align-items:center;gap:18px}
+.kicker::before{content:"";width:44px;height:2px;background:var(--lk-blue)}
+
+h1{font-family:Sora;font-weight:700;letter-spacing:-.035em;line-height:1.02}
+.blue{color:var(--lk-blue)}
+p.sub{font:400 34px/1.38 Inter;color:#C9D2DE;letter-spacing:-.01em}
+p.sub b{color:var(--white);font-weight:600}
+
+.footer{margin-top:auto;display:flex;align-items:flex-end;justify-content:space-between;gap:30px;padding-top:34px;border-top:1px solid var(--line)}
+.qual{font:500 24px/1.35 Inter;color:var(--mute)}
+.qual b{display:block;color:var(--white);font:600 30px/1.2 Sora;letter-spacing:-.02em;margin-top:6px}
+.cta{font:600 27px/1.2 Sora;color:var(--white);display:flex;align-items:center;gap:16px;text-align:right;letter-spacing:-.01em}
+.cta .arw{flex:none;width:64px;height:64px;border-radius:50%;background:var(--lk-blue);display:grid;place-items:center;box-shadow:0 0 40px rgba(0,128,255,.55)}
+.cta .arw svg{width:28px;height:28px}

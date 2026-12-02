@@ -1,0 +1,140 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>LK · Reel R$ 25 mil · peças gráficas</title>
+<!-- Peças gráficas do Reel (capa + styleframes para o editor de vídeo), moldura de repost e Story interativo.
+     Zonas seguras Reels: texto entre y 250 e ~1400 (base ocupada por legenda/botões do app). -->
+<style>
+@font-face{font-family:Sora;font-weight:600;src:url(../../../assets/sora-latin-600-normal.woff2)}
+@font-face{font-family:Sora;font-weight:700;src:url(../../../assets/sora-latin-700-normal.woff2)}
+@font-face{font-family:Sora;font-weight:800;src:url(../../../assets/sora-latin-800-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#222;-webkit-font-smoothing:antialiased;color:#fff}
+.art{position:relative;overflow:hidden;width:1080px;height:1920px;margin-bottom:40px;
+  background:radial-gradient(900px 800px at 80% 70%,rgba(0,128,255,.18),transparent 65%),radial-gradient(1200px 1000px at 15% 0%,#0B1F3A,transparent 70%),linear-gradient(180deg,#060912,#03050A)}
+.abs{position:absolute}
+.grain{position:absolute;inset:0;background:url(../../../assets/grain.png);mix-blend-mode:overlay;opacity:.4;pointer-events:none}
+.vig{position:absolute;inset:0;background:radial-gradient(120% 90% at 50% 45%,transparent 58%,rgba(0,0,0,.55));pointer-events:none}
+.h{font-family:Sora;font-weight:800;letter-spacing:-.05em;line-height:1.04;color:#fff}
+.b{color:#1E8BFF;text-shadow:0 0 40px rgba(0,128,255,.45)}
+.m{color:rgba(205,215,228,.8)}
+.lbl{font:700 22px/1 Sora;letter-spacing:.26em;text-transform:uppercase}
+.cap{position:absolute;left:90px;right:90px;text-align:center;font:700 44px/1.3 Sora;letter-spacing:-.01em}
+.cap span{background:rgba(0,0,0,.6);padding:6px 16px;border-radius:12px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.cap em{font-style:normal;color:#4DA6FF}
+.tag{position:absolute;left:90px;top:120px;font:700 18px/1 Sora;letter-spacing:.2em;color:rgba(255,255,255,.35)}
+svg{overflow:visible}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+ <filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="gl2" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="24"/></filter>
+ <linearGradient id="ln" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#2B5C99" stop-opacity=".5"/><stop offset=".55" stop-color="#1E8BFF"/><stop offset="1" stop-color="#8CCBFF"/></linearGradient>
+</defs></svg>
+
+<!-- CAPA DO REEL (título dentro do 1:1 central, y 420–1500) -->
+<section class="art" id="capa" data-format="ig_reel_cover" data-name="LK_Reel_25mil_CAPA_1080x1920">
+  <svg class="abs" style="left:0;top:0" width="1080" height="1920" id="cv"></svg>
+  <img class="abs" src="../../../assets/logo-lk-monograma.png" style="left:90px;top:300px;width:56px">
+  <div class="abs lbl m" style="left:90px;top:470px">Se sua empresa já fatura</div>
+  <div class="abs h" style="left:84px;top:520px;font-size:200px;letter-spacing:-.06em">R$&nbsp;25<span class="b">mil</span></div>
+  <div class="abs h m" style="left:90px;top:740px;font-size:52px;letter-spacing:-.03em">por mês…</div>
+  <div class="abs h" style="left:86px;top:880px;font-size:96px">TALVEZ O<br>PROBLEMA <span class="b">NÃO</span><br>SEJA FALTA DE<br>CLIENTES.</div>
+  <div class="vig"></div><div class="grain"></div>
+</section>
+
+<!-- STYLEFRAME 1 · GANCHO 0–4s -->
+<section class="art" id="sf1" data-format="ig_story" data-name="LK_Reel_25mil_SF1_Gancho_0-4s">
+  <div class="tag">STYLEFRAME 1 · 0–4s · GANCHO</div>
+  <div class="abs lbl m" style="left:90px;top:380px">Se sua empresa já fatura</div>
+  <div class="abs h" style="left:84px;top:430px;font-size:230px;letter-spacing:-.06em">R$&nbsp;25<br><span class="b">MIL</span></div>
+  <div class="abs h m" style="left:90px;top:910px;font-size:56px;letter-spacing:-.03em">por mês…</div>
+  <div class="cap" style="top:1180px"><span>talvez o problema <em>não seja falta de clientes.</em></span></div>
+  <div class="vig"></div><div class="grain"></div>
+</section>
+
+<!-- STYLEFRAME 2 · QUEBRA 4–12s -->
+<section class="art" id="sf2" data-format="ig_story" data-name="LK_Reel_25mil_SF2_Quebra_4-12s">
+  <div class="tag">STYLEFRAME 2 · 4–12s · QUEBRA DE EXPECTATIVA</div>
+  <div class="abs" style="left:90px;top:400px">
+    <div class="h m" style="font-size:96px;position:relative;display:inline-block;color:rgba(205,215,228,.45)">MAIS VENDAS<span style="position:absolute;left:-10px;right:-10px;top:52%;height:10px;background:#1E8BFF;box-shadow:0 0 24px #1E8BFF;transform:rotate(-2deg)"></span></div>
+    <svg width="60" height="120" viewBox="0 0 60 120" style="display:block;margin:40px 0 40px 10px"><path d="M30 6v100M8 84l22 24 22-24" fill="none" stroke="#4DA6FF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div class="h" style="font-size:112px">PROCESSO<br><span class="b">PREVISÍVEL.</span></div></div>
+  <div class="cap" style="top:1180px"><span>você tenta aumentar as vendas… mas ainda não transformou <em>aquisição em processo.</em></span></div>
+  <div class="vig"></div><div class="grain"></div>
+</section>
+
+<!-- STYLEFRAME 3 · FLUXO 12–25s -->
+<section class="art" id="sf3" data-format="ig_story" data-name="LK_Reel_25mil_SF3_Fluxo_12-25s">
+  <div class="tag">STYLEFRAME 3 · 12–25s · O CAMINHO SEM CONTROLE</div>
+  <svg class="abs" style="left:0;top:0" width="1080" height="1920" id="fl"></svg>
+  <div class="cap" style="top:1180px"><span>quais campanhas trazem <em>oportunidades reais?</em></span></div>
+  <div class="vig"></div><div class="grain"></div>
+</section>
+
+<!-- STYLEFRAME 4 · CONCLUSÃO 25–33s -->
+<section class="art" id="sf4" data-format="ig_story" data-name="LK_Reel_25mil_SF4_Processo_25-33s">
+  <div class="tag">STYLEFRAME 4 · 25–33s · DO CAOS AO PROCESSO</div>
+  <svg class="abs" style="left:0;top:0" width="1080" height="1920" id="pr"></svg>
+  <div class="abs h" style="left:86px;top:340px;font-size:84px">MARKETING NÃO É<br>SÓ ATRAIR PESSOAS.<br><span class="b">É PROCESSO.</span></div>
+  <div class="cap" style="top:1180px"><span>conectar <em>aquisição, qualificação e vendas.</em></span></div>
+  <div class="vig"></div><div class="grain"></div>
+</section>
+
+<!-- STYLEFRAME 5 · CTA 33–40s -->
+<section class="art" id="sf5" data-format="ig_story" data-name="LK_Reel_25mil_SF5_CTA_33-40s">
+  <div class="tag">STYLEFRAME 5 · 33–40s · CTA</div>
+  <div class="abs" style="left:540px;top:760px;width:900px;height:900px;margin-left:-450px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,128,255,.3),transparent)"></div>
+  <img class="abs" src="../../../assets/logo-lk-full.png" style="left:50%;top:420px;width:320px;margin-left:-160px">
+  <div class="abs h" style="left:0;right:0;top:720px;text-align:center;font-size:96px">CRESCIMENTO<br>NÃO É ACASO.<br><span class="b">É ESTRATÉGIA.</span></div>
+  <div class="abs lbl" style="left:0;right:0;top:1110px;text-align:center;color:#4DA6FF">Siga a LK · crescimento de negócios na prática</div>
+  <div class="vig"></div><div class="grain"></div>
+</section>
+
+<!-- STORY · MOLDURA DE REPOST (card do Reel compartilhado no centro: área livre y ≈ 560–1500) -->
+<section class="art" id="rp" data-format="ig_story" data-name="LK_Story_Repost_Reel_25mil_moldura">
+  <img class="abs" src="../../../assets/logo-lk-monograma.png" style="left:90px;top:270px;width:52px">
+  <div class="abs lbl" style="left:170px;top:288px;color:#4DA6FF">Novo Reel</div>
+  <div class="abs h" style="left:86px;top:360px;font-size:62px;line-height:1.1">Fatura <span class="b">R$ 25 mil</span>/mês?<br>Assista até o final.</div>
+  
+  <div class="abs" style="left:0;right:0;top:1470px;text-align:center">
+    <svg width="40" height="56" viewBox="0 0 40 56" style="display:block;margin:0 auto 18px;filter:drop-shadow(0 0 10px #0080FF)"><path d="M20 52V6M4 22L20 6l16 16" fill="none" stroke="#2E93FF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div style="font:800 40px/1 Sora;letter-spacing:-.02em">TOQUE PARA <span class="b">ASSISTIR</span></div></div>
+  <div class="vig"></div><div class="grain"></div>
+</section>
+
+<!-- STORY ESTÁTICO INTERATIVO (enquete nativa: área livre y ≈ 1020–1330) -->
+<section class="art" id="st" data-format="ig_story" data-name="LK_Story_Enquete_Marketing_Acompanha">
+  <svg class="abs" style="left:0;top:0" width="1080" height="1920" id="gr"></svg>
+  <img class="abs" src="../../../assets/logo-lk-full.png" style="left:84px;top:262px;width:118px">
+  <div class="abs h" style="left:86px;top:430px;font-size:104px">SUA EMPRESA<br>CRESCE…</div>
+  <div class="abs h" style="left:86px;top:670px;font-size:84px">MAS SEU MARKETING<br><span class="b">ACOMPANHA?</span></div>
+  <div class="abs" style="left:90px;top:900px;font:600 38px/1.35 Sora;letter-spacing:-.015em;color:rgba(214,224,236,.9)">Você sabe de onde vêm seus melhores clientes?</div>
+  <div class="vig"></div><div class="grain"></div>
+</section>
+
+<script>
+const T=(x,y,t,o={})=>`<text x="${x}" y="${y}" text-anchor="${o.a||'middle'}" font-family="Sora" font-weight="${o.w||700}" font-size="${o.s||26}" letter-spacing="${o.ls??4}" fill="${o.c||'#fff'}">${t}</text>`;
+const node=(x,y,lit)=>lit?`<circle cx="${x}" cy="${y}" r="60" fill="#1E8BFF" opacity=".3" filter="url(#gl2)"/><circle cx="${x}" cy="${y}" r="18" fill="#E8F4FF" filter="url(#gl)"/><circle cx="${x}" cy="${y}" r="36" fill="none" stroke="#8CCBFF" stroke-width="2"/>`
+  :`<circle cx="${x}" cy="${y}" r="22" fill="#06101E" stroke="#1E8BFF" stroke-width="4" filter="url(#gl)"/><circle cx="${x}" cy="${y}" r="8" fill="#9FD0FF"/>`;
+// capa: curva ascendente discreta atrás do texto
+document.getElementById('cv').innerHTML=`<path d="M-20,1500 C300,1480 420,1380 600,1300 S900,1080 1120,980" fill="none" stroke="#1E8BFF" stroke-width="18" opacity=".22" filter="url(#gl2)"/><path d="M-20,1500 C300,1480 420,1380 600,1300 S900,1080 1120,980" fill="none" stroke="url(#ln)" stroke-width="4" opacity=".7"/>`;
+// SF3: fluxo vertical anúncio → lead → atendimento → venda, ligações com "?"
+{const st=['ANÚNCIO','LEAD','ATENDIMENTO','VENDA'],ys=[380,580,780,980],x=300;let s='';
+ for(let i=0;i<3;i++)s+=`<path d="M${x},${ys[i]+30} V${ys[i+1]-30}" stroke="#4DA6FF" stroke-width="4" stroke-dasharray="10 14" opacity=".75"/>`+T(x+70,(ys[i]+ys[i+1])/2+22,'?',{s:64,w:800,c:'#4DA6FF',a:'start',ls:0});
+ st.forEach((t,i)=>{s+=node(x,ys[i],i===3)+T(x+70,ys[i]+10,t,{a:'start',s:40,w:800,ls:2})});
+ s+=`<g opacity=".28">${[0,1,2,3,4,5].map(i=>`<rect x="${640+i*58}" y="${1000-(40+((i*53)%7)*24)}" width="40" height="${40+((i*53)%7)*24}" rx="5" fill="#1E8BFF"/>`).join('')}</g>`;
+ document.getElementById('fl').innerHTML=s;}
+// SF4: pontos soltos (caos) à esquerda → linha conectada à direita
+{let s='';const r=(i)=>{const x=Math.sin(i*127.1+3)*43758.5;return x-Math.floor(x)};
+ for(let i=0;i<26;i++)s+=`<circle cx="${110+r(i)*330}" cy="${760+r(i+40)*320}" r="${4+r(i+80)*7}" fill="#4DA6FF" opacity="${.2+r(i+9)*.5}"/>`;
+ const N=[[500,1000],[680,920],[860,820],[990,700]],d=`M500,1000 C590,1000 590,920 680,920 C770,920 770,820 860,820 C925,820 925,700 990,700`;
+ s+=`<path d="M440,960 C470,980 480,1000 500,1000" stroke="#4DA6FF" stroke-width="3" stroke-dasharray="4 10" fill="none" opacity=".6"/>`;
+ s+=`<path d="${d}" fill="none" stroke="#1E8BFF" stroke-width="16" opacity=".3" filter="url(#gl2)"/><path d="${d}" fill="none" stroke="url(#ln)" stroke-width="5" filter="url(#gl)"/>`;
+ N.forEach(([x,y],i)=>s+=node(x,y,i===3));
+ s+=T(680,975,'AQUISIÇÃO',{s:26})+T(830,768,'QUALIFICAÇÃO',{s:26})+T(990,640,'VENDAS',{s:26,a:'end'});
+ document.getElementById('pr').innerHTML=s;}
+// Story estático: empresa cresce (linha sólida) × marketing que fica para trás (linha tracejada)
+{const d1='M90,1560 C330,1540 470,1480 620,1400 S880,1220 990,1140',d2='M90,1580 C330,1575 520,1560 700,1545 S900,1520 990,1515';
+ document.getElementById('gr').innerHTML=`<path d="${d1}" fill="none" stroke="#1E8BFF" stroke-width="16" opacity=".3" filter="url(#gl2)"/><path d="${d1}" fill="none" stroke="url(#ln)" stroke-width="5" filter="url(#gl)"/>
+  <path d="${d2}" fill="none" stroke="rgba(205,215,228,.5)" stroke-width="4" stroke-dasharray="12 14"/>
+  ${node(990,1140,true)}<circle cx="990" cy="1515" r="10" fill="#03050A" stroke="rgba(205,215,228,.6)" stroke-width="3"/>
+  ${T(990,1092,'EMPRESA',{a:'end',s:22})}${T(990,1475,'MARKETING',{a:'end',s:22,c:'rgba(205,215,228,.75)'})}
+  <path d="M990,1180 V1490" stroke="#4DA6FF" stroke-width="2" stroke-dasharray="3 8" opacity=".6"/>${T(950,1345,'?',{s:56,w:800,c:'#4DA6FF',ls:0,a:'end'})}`;}
+</script></body></html>
