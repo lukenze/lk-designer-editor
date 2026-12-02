@@ -104,6 +104,72 @@ python3 $Q/ocr_check.py $J/export/<peca>.png copy.txt
 - Um resumo curto em português: o que foi feito, decisões de arte e o que foi conferido.
 - Revisões futuras recebem `_v2` e nunca sobrescrevem o anterior.
 
+## Do briefing ao vídeo entregue (Reel 1080×1920)
+
+> Leia antes `03_producao/GUIA_PRODUCAO_AUDIOVISUAL_LK.md`, o padrão obrigatório de linguagem, animação, áudio e QC.
+> Comandos completos: `03_producao/COMO_PRODUZIR.md`, seção 4.
+
+**1. Roteiro e aprovação.**
+- Quebre a narração em frases curtas (uma ideia por frase) e marque a palavra-chave de cada uma.
+- Em `motor/versoes.py`:
+  - adicione os segmentos em `SEG`;
+  - crie a versão em `VERSOES` (sequência, pausas, tipos de cena, duração do logo);
+  - coloque em `FONETICO` os segmentos que dizem "LK", escrito como "éle cá".
+- **Mostre o roteiro ao cliente antes de gerar a voz**, porque gera custo de créditos.
+
+**2. Voz** (ElevenLabs, voz Alex Pinhol, pt-BR).
+```bash
+export ELEVENLABS_API_KEY=...        # pelo ambiente ou secret, nunca em arquivo
+export LK_VIDEO_ROOT=/caminho/do/projeto_video   # com as pastas "03 - VOZES E NARRACOES", "04 - MUSICAS E EFEITOS", "07 - PROJETOS EDITAVEIS/{timelines,renders_tmp}"
+python 02_modelos/video/tts/elevenlabs_narracao.py definitiva alex_pinhol <seg1> <seg2> ...
+```
+
+**3. Timeline.**
+- Os tempos de cada palavra viram a timeline:
+  ```bash
+  LK_VOZ=elevenlabs LK_STRETCH=1.06 python 02_modelos/video/motor/make_timeline.py <versao>
+  ```
+- Mire 35 a 45 s.
+
+**4. Cenas.**
+- Crie `motor/<versao>_scenes.js`, a partir de uma biblioteca parecida (catálogo em `02_modelos/MODELOS.md`). Cada cena é uma função `B.<tipo>(sc)`, que devolve `{el, upd(t)}`:
+  - tudo é calculado a partir do tempo `t`;
+  - use `WT(seg, 'palavra')` para sincronizar com a fala;
+  - use `cue(t, 'whoosh_soft', volume)` para os efeitos sonoros.
+- Siga o guia:
+  - texto como cena, com uma palavra-chave em azul;
+  - movimento constante;
+  - objeto que atravessa cenas;
+  - transições com motivo;
+  - final com o logo oficial e "Siga a LK Performance Digital".
+
+**5. Montar o engine.**
+- Junte `engine2.html` com os scripts de personagem (se houver) e o `<versao>_scenes.js`. Eles entram antes da linha `// ───────────────────────── montagem` e o resultado vira `engine_<versao>.html`.
+- Para 3D, tipografia por GSAP e desfoque de movimento, use `motor/vendor/` (exemplo em `motor/testes/poc_v3.html`).
+
+**6. Quadros-chave antes do render longo.**
+- Rode:
+  ```bash
+  LK_ENGINE=engine_<versao>.html node render.js <timeline.json> st/s.png --still 0.5,4,8,12,...
+  ```
+- Abra cada PNG: composição, área segura (y 250–1580), nenhum segundo vazio. Corrija antes de seguir.
+
+**7. Render, mixagem e multiplex.**
+- Rode o render destacado (de 5 a 25 min).
+- Depois a mixagem: `LK_TMPDIR=<versao> python mix2.py <versao> "<trilha licenciada>.mp3" 0`.
+- Por fim, o multiplex com o `ffmpeg` (AAC 320k, `+faststart`).
+
+**8. QC do vídeo.**
+- `ffprobe`: 1080×1920, 30 fps, duração.
+- `ebur128`: −14 LUFS e pico ≤ −1,5.
+- Decodificação completa sem erro.
+- Transcrição com Whisper (`tts/qc_voz.py`), que deve bater com o roteiro (e o "LK" em português).
+- **Folha de quadros a 1 fps aberta e revisada.**
+
+**9. Entregar.**
+- O MP4, a **capa do Reel em 1080×1920** (título no miolo, recortes 3:4 e 4:5 conferidos) e, se pedido, o Story complementar.
+- Junto, a folha de quadros e um resumo curto.
+
 ## Regras que não podem ser quebradas
 - Nada inventado que pareça real: métricas, resultados, depoimentos, preços, selos ou prints.
 - Logo e marca só por arquivo oficial; nunca redesenhar.
